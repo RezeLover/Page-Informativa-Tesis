@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page informativa - Tesis">
+    <title>Mi Proyecto de Tesis</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Mi Tesis</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#acerca" class="nav-link">Acerca de</a></li>
+                <li><a href="#contenido" class="nav-link">Contenido</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a Mi Proyecto de Tesis</h1>
+            <p class="hero-subtitle">Una plataforma informativa dedicada a presentar investigación de calidad</p>
+            <button class="btn btn-primary" onclick="document.querySelector('#acerca').scrollIntoView({ behavior: 'smooth' })">
+                Conocer más
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección Acerca de -->
+    <section id="acerca" class="acerca">
+        <div class="container">
+            <h2>Acerca de este Proyecto</h2>
+            <p>
+                Este proyecto representa mi investigación y esfuerzo dedicado a explorar y presentar
+                información relevante sobre el tema central de mi tesis. Aquí encontrarás todos los detalles,
+                hallazgos y conclusiones de mi trabajo académico.
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3>Investigación Rigurosa</h3>
+                    <p>Basada en fuentes confiables y metodología científica</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💡</div>
+                    <h3>Innovación</h3>
+                    <p>Aportes originales al campo de estudio</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Claridad</h3>
+                    <p>Presentación clara y accesible de conceptos complejos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contenido -->
+    <section id="contenido" class="contenido">
+        <div class="container">
+            <h2>Contenido Principal</h2>
+            <div class="content-grid">
+                <div class="content-item">
+                    <h3>Capítulo 1: Introducción</h3>
+                    <p>Presentación del problema de investigación y sus antecedentes contextuales.</p>
+                </div>
+                <div class="content-item">
+                    <h3>Capítulo 2: Marco Teórico</h3>
+                    <p>Revisión exhaustiva de literatura y marcos conceptuales relevantes.</p>
+                </div>
+                <div class="content-item">
+                    <h3>Capítulo 3: Metodología</h3>
+                    <p>Descripción detallada del diseño de investigación y técnicas empleadas.</p>
+                </div>
+                <div class="content-item">
+                    <h3>Capítulo 4: Resultados</h3>
+                    <p>Análisis de datos y presentación de hallazgos principales.</p>
+                </div>
+                <div class="content-item">
+                    <h3>Capítulo 5: Discusión</h3>
+                    <p>Interpretación de resultados y su implicancia en el campo.</p>
+                </div>
+                <div class="content-item">
+                    <h3>Capítulo 6: Conclusiones</h3>
+                    <p>Síntesis de hallazgos y recomendaciones para futuras investigaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contacto</h2>
+            <p>¿Tienes preguntas o comentarios sobre mi investigación?</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="icon">📧</span>
+                    <p>correo@ejemplo.com</p>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">📱</span>
+                    <p>+34 XXX XXX XXX</p>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">🔗</span>
+                    <p><a href="#">LinkedIn / Perfil Académico</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mi Proyecto de Tesis. Todos los derechos reservados.</p>
+            <p>Realizado con ❤️ para la investigación académica</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
